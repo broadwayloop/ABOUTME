@@ -1,3 +1,4 @@
 # ABOUTME
-<img width="640" height="248" alt="Untitled1194_20261231161015" src="https://github.com/user-attachments/assets/a6ac6d2c-097f-4878-a855-943f4d6f3c14" />
+<img width="1500" height="500" alt="Untitled1195_20261231161605" src="https://github.com/user-attachments/assets/4fa7b274-e52a-46c6-8f47-5217ac8bb6cc" />
+
 
