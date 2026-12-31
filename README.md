@@ -1,3 +1,3 @@
 # ABOUTME
-<img width="574" height="640" alt="Untitled1150_20261122194846" src="https://github.com/user-attachments/assets/dcae3308-acaf-42ae-a2ea-5206a02f3f1e" />
-wip 
+<img width="640" height="248" alt="Untitled1194_20261231161015" src="https://github.com/user-attachments/assets/a6ac6d2c-097f-4878-a855-943f4d6f3c14" />
+
